@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DZ EXPLORER | Détails du lieu</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            DZ <span>EXPLORER.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="index.html#destinations">Destinations</a>
+            <a href="index.html#favorites">Mes favoris</a>
+            <a href="index.html#about">À propos</a>
+        </nav>
+    </header>
+
+    <main class="place-details">
+
+        <section class="place-hero">
+           <img
+                id="placeImage"
+                src=""
+                alt="Lieu touristique"
+                fetchpriority="high"
+                decoding="async"
+            >
+
+            <div class="place-overlay">
+                <span>EXPLOREZ L'ALGÉRIE</span>
+                <h1 id="placeTitle">Découvrir le lieu</h1>
+            </div>
+        </section>
+
+        <section class="place-information">
+            <span class="section-label">DÉCOUVERTE</span>
+
+            <h2>À propos de ce lieu</h2>
+
+            <p id="placeDescription"></p>
+<div class="place-extra-info">
+
+    <div class="info-item">
+        <span class="section-label">01 — HISTOIRE</span>
+        <h3>Histoire et patrimoine</h3>
+        <p id="placeHistory"></p>
+    </div>
+
+    <div class="info-item">
+        <span class="section-label">02 — DÉCOUVERTE</span>
+        <h3>Architecture et caractéristiques</h3>
+        <p id="placeArchitecture"></p>
+    </div>
+
+    <div class="info-item">
+        <span class="section-label">03 — EXPÉRIENCE</span>
+        <h3>Que découvrir ?</h3>
+        <p id="placeActivities"></p>
+    </div>
+
+</div>
+<!-- GALERIE PHOTOS -->
+<section class="place-photo-section">
+    <span class="section-label">GALERIE PHOTOS</span>
+    <h2>Découvrez ce lieu en images</h2>
+
+    <div class="place-details-gallery" id="placeGallery"></div>
+</section>
+
+            <a id="placeMap" href="#" target="_blank"
+               rel="noopener noreferrer" class="map-button">
+                Voir sur Google Maps
+            </a>
+
+            <br>
+
+            <a href="index.html#destinations" class="nav-button">
+                Retour aux destinations
+            </a>
+        </section>
+
+    </main>
+ <script src="js/place.js"></script>
+</body>
+</html>

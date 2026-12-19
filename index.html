@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="Jn01NV9GhzEs8LiAJngvpY3rAaA5RnQSFKQKm6h7GC0" />
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>DZ Explorer | Découvrez l'Algérie</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            DZ <span>EXPLORER</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">Accueil</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#about">À propos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+<div class="nav-actions">
+
+    <button id="themeToggle" class="theme-toggle" type="button">
+        🌙 Dark Mode
+    </button>
+
+    <a href="#destinations" class="nav-button">
+        Explorer
+    </a>
+
+</div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                BIENVENUE EN ALGÉRIE
+            </span>
+
+            <h1>
+                Explorez l'Algérie
+                <br>
+                <span>autrement.</span>
+            </h1>
+
+            <p>
+                Des montagnes majestueuses aux plages
+                méditerranéennes, découvrez un pays
+                aux mille merveilles.
+            </p>
+
+            <a href="#destinations" class="hero-button">
+                Découvrir les destinations →
+            </a>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>48° — 10°</span>
+            <span>TERRE DE BEAUTÉ ET D'HISTOIRE</span>
+        </div>
+
+    </section>
+
+
+    <!-- DESTINATIONS SECTION -->
+    <section class="destinations section" id="destinations">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-label">
+                    NOS DESTINATIONS
+                </span>
+
+                <h2>
+                    Découvrez nos <span>merveilles.</span>
+                </h2>
+            </div>
+
+            <p>
+                Explorez les plus beaux endroits
+                de l'Algérie et laissez-vous inspirer.
+            </p>
+
+        </div>
+
+
+<!-- SEARCH AND FILTER -->
+
+<div class="destination-tools">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Rechercher une destination..."
+    >
+
+    <select id="regionFilter">
+
+        <option value="all">Toutes les régions</option>
+
+        <option value="est">Est algérien</option>
+
+        <option value="sud">Sud algérien</option>
+
+        <option value="nord">Nord algérien</option>
+
+    </select>
+
+    <button id="resetFilters" type="button">
+        Réinitialiser
+    </button>
+
+</div>
+        
+<div class="destination-grid">
+
+    <!-- CONSTANTINE -->
+    <article class="destination-card"
+             data-region="est"
+             data-name="constantine">
+
+        <div class="destination-image constantine"></div>
+
+        <div class="destination-info">
+            <span>EST ALGÉRIEN</span>
+            <h3>Constantine</h3>
+            <p>La ville des ponts suspendus.</p>
+
+            <button class="favorite-btn"
+                    data-name="Constantine"
+                    type="button">
+                ♡ Ajouter aux favoris
+            </button>
+        </div>
+           <a href="destination.html?name=constantine"
+           class="nav-button">
+           Découvrir
+           </a>
+    </article>
+
+
+    <!-- DJANET -->
+    <article class="destination-card"
+             data-region="sud"
+             data-name="djanet">
+
+        <div class="destination-image sahara"></div>
+
+        <div class="destination-info">
+            <span>SUD ALGÉRIEN</span>
+            <h3>Djanet</h3>
+            <p>La magie du désert.</p>
+
+            <button class="favorite-btn"
+                    data-name="Djanet"
+                    type="button">
+                ♡ Ajouter aux favoris
+            </button>
+        </div>
+         <a href="destination.html?name=djanet"
+          class="nav-button">
+          Découvrir
+          </a>
+    </article>
+
+
+    <!-- TIPAZA -->
+    <article class="destination-card"
+             data-region="nord"
+             data-name="tipaza">
+
+        <div class="destination-image tipaza"></div>
+
+        <div class="destination-info">
+            <span>NORD ALGÉRIEN</span>
+            <h3>Tipaza</h3>
+            <p>Entre histoire et Méditerranée.</p>
+
+            <button class="favorite-btn"
+                    data-name="Tipaza"
+                    type="button">
+                ♡ Ajouter aux favoris
+            </button>
+        </div>
+           <a href="destination.html?name=tipaza"
+            class="nav-button">
+            Découvrir
+            </a>
+    </article>
+
+
+    <!-- BEJAIA -->
+    <article class="destination-card"
+             data-region="est"
+             data-name="bejaia">
+
+        <div class="destination-image bejaia"></div>
+
+        <div class="destination-info">
+            <span>EST ALGÉRIEN</span>
+            <h3>Béjaïa</h3>
+            <p>Nature, montagnes et mer.</p>
+
+            <button class="favorite-btn"
+                    data-name="Béjaïa"
+                    type="button">
+                ♡ Ajouter aux favoris
+            </button>
+        </div>
+          <a href="destination.html?name=bejaia"
+           class="nav-button">
+           Découvrir
+            </a>
+    </article>
+
+</div>
+
+
+    </section>
+<!-- FAVORITES SECTION -->
+<section class="favorites section" id="favorites">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-label">
+                VOS DESTINATIONS PRÉFÉRÉES
+            </span>
+
+            <h2>
+                Mes <span>favoris.</span>
+            </h2>
+        </div>
+
+        <p>
+            Retrouvez ici les destinations
+            que vous avez enregistrées.
+        </p>
+
+    </div>
+
+    <div class="favorites-grid" id="favoritesGrid">
+
+        <!-- Les destinations favorites seront affichées ici -->
+
+    </div>
+
+    <p class="empty-favorites" id="emptyFavorites">
+        Vous n'avez pas encore de destinations favorites.
+    </p>
+
+</section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+
+        <span class="section-label">
+            À PROPOS DE L'ALGÉRIE
+        </span>
+
+        <h2>
+            Un pays, mille histoires,
+            <span>une beauté infinie.</span>
+        </h2>
+
+        <p>
+            L'Algérie est une destination exceptionnelle
+            où se rencontrent la richesse culturelle,
+            les paysages naturels et un patrimoine historique
+            remarquable.
+        </p>
+
+        <a href="#destinations" class="about-button">
+            Explorer davantage →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <h2>DZ EXPLORER</h2>
+
+        <p>
+            L'Algérie, mille paysages,
+            une seule destination.
+        </p>
+
+        <span>
+            © 2026 DZ Explorer. Tous droits réservés.
+        </span>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

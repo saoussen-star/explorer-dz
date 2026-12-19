@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DZ EXPLORER | Destination</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            DZ <span>EXPLORER.</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            <a href="index.html#destinations">Destinations</a>
+            <a href="index.html#favorites">Mes favoris</a>
+            <a href="index.html#about">À propos</a>
+        </nav>
+
+    </header>
+
+    <main class="destination-details">
+
+
+<section class="details-hero">
+
+    <img
+        id="destinationImage"
+        src="assets/images/constantine.jpg"
+        alt="Destination touristique"
+    >
+
+
+<div class="details-overlay">
+
+    <span class="hero-label">EXPLOREZ L'ALGÉRIE</span>
+
+    <h1 id="destinationTitle">Constantine</h1>
+
+    <p id="destinationSubtitle">
+        La ville des ponts suspendus
+    </p>
+
+    <div class="destination-description-block">
+
+        <span class="section-label">
+            DÉCOUVREZ LA DESTINATION
+        </span>
+
+        <h2>À propos de cette destination</h2>
+
+        <p id="destinationDescription">
+            Découvrez le patrimoine et les paysages de cette destination.
+        </p>
+
+    </div>
+
+    <a href="#placesGrid" class="hero-discover-btn">
+        Explorer les lieux
+        <span>↘</span>
+    </a>
+
+</div>
+
+
+    <div class="destination-side-list">
+
+        <a href="destination.html?name=constantine" class="side-destination active">
+            <img src="assets/images/constantine.jpg" alt="Constantine">
+            <span>01</span>
+        </a>
+
+        <a href="destination.html?name=djanet" class="side-destination">
+            <img src="assets/images/djanet.jpg" alt="Djanet">
+            <span>02</span>
+        </a>
+
+        <a href="destination.html?name=tipaza" class="side-destination">
+            <img src="assets/images/tipaza.jpg" alt="Tipaza">
+            <span>03</span>
+        </a>
+
+        <a href="destination.html?name=bejaia" class="side-destination">
+            <img src="assets/images/bejaia.jpg" alt="Béjaïa">
+            <span>04</span>
+        </a>
+
+    </div>
+
+    <div class="hero-bottom-label">
+        <span>ALGÉRIE</span>
+        <span>EXPLORE · DISCOVER · EXPERIENCE</span>
+    </div>
+
+</section>
+
+
+        <!-- SECTION: LIEUX INCONTOURNABLES -->
+        <section class="places-section">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    EXPLOREZ DAVANTAGE
+                </span>
+
+                <h2>Les lieux incontournables.</h2>
+
+                <p>
+                    Découvrez les endroits à ne pas manquer
+                    lors de votre visite.
+                </p>
+
+            </div>
+
+            <div class="places-grid" id="placesGrid">
+            
+                <!-- Les lieux seront ajoutés avec JavaScript -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/destination.js"></script>
+
+
+</body>
+</html>
